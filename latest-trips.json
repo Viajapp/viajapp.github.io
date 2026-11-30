@@ -1,12 +1,46 @@
 {
-  "generatedAt": "2026-11-30T05:31:22.183Z",
+  "generatedAt": "2026-11-30T20:41:03.299Z",
   "trips": [
     {
-      "id": "d89f2f5c-8614-4c5b-b6c3-7a72561daa9f",
+      "id": "2462595b-a9bb-43d3-ba50-d5141de9d396",
+      "driverId": "74329b7c-aacc-49c2-809a-bd1f141c22a9",
+      "nombreOrigen": "Buenos Aires",
+      "nombreDestino": "Mar del Plata",
+      "fecha": "2026-11-30T23:08:00.000Z",
+      "hora": "23:08",
+      "lugares": 1,
+      "precio": 20000,
+      "informacion": "",
+      "aceptaPaquetes": true,
+      "paquetesConfig": {
+        "chico": {
+          "activo": true,
+          "precio": 0,
+          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
+        },
+        "mediano": {
+          "activo": true,
+          "precio": 0,
+          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
+        },
+        "grande": {
+          "activo": true,
+          "precio": 3000,
+          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
+        }
+      },
+      "userData": {
+        "username": "Francisco Serafini",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2F74329b7c-aacc-49c2-809a-bd1f141c22a9.jpg?alt=media&token=af686274-a515-4b40-acd1-75495a50432e",
+        "verified": false
+      }
+    },
+    {
+      "id": "34c6bdf5-e609-4d34-817a-02a216682783",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
       "nombreOrigen": "Necochea",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-11-30T11:00:00.000Z",
+      "fecha": "2026-12-01T11:00:00.000Z",
       "hora": "11:00",
       "lugares": 4,
       "precio": 30000,
@@ -20,40 +54,11 @@
       }
     },
     {
-      "id": "7149b9e5-2dd8-42a7-98e4-bb4f4e2f5ae4",
-      "driverId": "3187cffc-0b04-4576-a9f8-6682651e8c2a",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Mar del Plata",
-      "fecha": "2026-11-30T12:00:00.000Z",
-      "hora": "12:00",
-      "lugares": 3,
-      "precio": 15000,
-      "informacion": "solo los lunes\n\n\n",
-      "aceptaPaquetes": true,
-      "paquetesConfig": {
-        "chico": {
-          "activo": true,
-          "precio": 8000,
-          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
-        },
-        "mediano": {
-          "activo": true,
-          "precio": 10000,
-          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
-        }
-      },
-      "userData": {
-        "username": "Erica Alberto",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2F3187cffc-0b04-4576-a9f8-6682651e8c2a.jpg?alt=media&token=f2654a43-58fb-49a4-9a92-2a6e1ab01949",
-        "verified": true
-      }
-    },
-    {
-      "id": "51e06962-a983-41c3-a879-1796a5b53865",
+      "id": "efb6df3e-17b1-427e-93fb-bd8e5a77b7f5",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-11-30T14:00:00.000Z",
+      "fecha": "2026-12-01T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 1,
       "precio": 0,
@@ -83,11 +88,11 @@
       }
     },
     {
-      "id": "d528c9a2-b5a9-4423-847d-899e01e9e03f",
+      "id": "68b435a3-3e21-49e1-afe7-117d935d680a",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-11-30T14:00:00.000Z",
+      "fecha": "2026-12-01T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 3,
       "precio": 8000,
@@ -107,11 +112,11 @@
       }
     },
     {
-      "id": "03853f62-935a-4f1f-9e5b-a108b55988a1",
+      "id": "53e70b35-c4a3-4ab1-b138-759cffba5a6d",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Miramar",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-11-30T15:30:00.000Z",
+      "fecha": "2026-12-01T15:30:00.000Z",
       "hora": "15:30",
       "lugares": 1,
       "precio": 0,
