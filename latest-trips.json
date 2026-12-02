@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T13:26:51.848Z",
+  "generatedAt": "2026-12-02T13:25:24.400Z",
   "trips": [
     {
-      "id": "efb6df3e-17b1-427e-93fb-bd8e5a77b7f5",
+      "id": "5abe2e6f-035c-4b0f-9232-9e2cbc272c6b",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-01T14:00:00.000Z",
+      "fecha": "2026-12-02T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 1,
       "precio": 0,
@@ -36,11 +36,11 @@
       }
     },
     {
-      "id": "68b435a3-3e21-49e1-afe7-117d935d680a",
+      "id": "48395a5c-6bc0-45c7-894b-49b66f51785e",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-01T14:00:00.000Z",
+      "fecha": "2026-12-02T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 3,
       "precio": 8000,
@@ -60,11 +60,11 @@
       }
     },
     {
-      "id": "53e70b35-c4a3-4ab1-b138-759cffba5a6d",
+      "id": "47c750aa-83f7-4eeb-abfa-c834b21fac0e",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Miramar",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-01T15:30:00.000Z",
+      "fecha": "2026-12-02T15:30:00.000Z",
       "hora": "15:30",
       "lugares": 1,
       "precio": 0,
@@ -94,11 +94,11 @@
       }
     },
     {
-      "id": "1effb912-033a-4793-8ca6-7fa99264798a",
+      "id": "461ab5a7-9ea4-4476-a889-983444aa9981",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
       "nombreOrigen": "Necochea",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-02T11:00:00.000Z",
+      "fecha": "2026-12-03T11:00:00.000Z",
       "hora": "11:00",
       "lugares": 4,
       "precio": 30000,
@@ -112,31 +112,21 @@
       }
     },
     {
-      "id": "5abe2e6f-035c-4b0f-9232-9e2cbc272c6b",
+      "id": "fff074b5-921b-489c-aad9-d3070fd6d47c",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-02T14:00:00.000Z",
+      "fecha": "2026-12-03T14:00:00.000Z",
       "hora": "14:00",
-      "lugares": 1,
-      "precio": 0,
-      "informacion": "transporte en Fiat uno rojo 3 puertas año 2005. consultar por bultos de más de 10kg y especificar tamaño",
+      "lugares": 3,
+      "precio": 8000,
+      "informacion": "viaje en Fiat uno rojo 3 puertas modelo 2005 con Vtv vigente y papeles en regla.",
       "aceptaPaquetes": true,
       "paquetesConfig": {
         "chico": {
           "activo": true,
           "precio": 5000,
           "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
-        },
-        "mediano": {
-          "activo": true,
-          "precio": 15000,
-          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
-        },
-        "grande": {
-          "activo": true,
-          "precio": 30000,
-          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
         }
       },
       "userData": {
