@@ -1,30 +1,46 @@
 {
-  "generatedAt": "2026-12-04T10:03:11.298Z",
+  "generatedAt": "2026-12-04T20:09:44.794Z",
   "trips": [
     {
-      "id": "386a3c2d-b416-4e46-8601-6a20f100fc37",
-      "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-04T11:00:00.000Z",
-      "hora": "11:00",
-      "lugares": 4,
-      "precio": 30000,
-      "informacion": "Cuento con auto habilitado para transporte de pasajeros (taxi)",
-      "aceptaPaquetes": false,
-      "paquetesConfig": null,
+      "id": "e882fdcc-ba9d-4807-ab31-f83f1b5dd52f",
+      "driverId": "cf3f5c01-e62f-45a2-8213-57c867f6824a",
+      "nombreOrigen": "Buenos Aires",
+      "nombreDestino": "Córdoba",
+      "fecha": "2026-12-05T08:00:00.000Z",
+      "hora": "08:00",
+      "lugares": 1,
+      "precio": 75000,
+      "informacion": "",
+      "aceptaPaquetes": true,
+      "paquetesConfig": {
+        "chico": {
+          "activo": true,
+          "precio": 20000,
+          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
+        },
+        "mediano": {
+          "activo": true,
+          "precio": 32000,
+          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
+        },
+        "grande": {
+          "activo": true,
+          "precio": 62000,
+          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
+        }
+      },
       "userData": {
-        "username": "Agustín Guardia",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb2e9447e-e41a-49be-ad49-17ca42c60944.jpg?alt=media&token=bd6cedb8-33fa-417d-8428-20a53d5c8be8",
-        "verified": true
+        "username": "Agustín Sifuentes",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fcf3f5c01-e62f-45a2-8213-57c867f6824a.jpg?alt=media&token=1c884e34-5581-4a97-b1a2-5ae44422eff6",
+        "verified": false
       }
     },
     {
-      "id": "9417c3f1-3a2f-40fd-b8b5-c7b27786de89",
+      "id": "e0cbd7f1-bdf4-4c94-ab78-ba4b1fd6113c",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-04T14:00:00.000Z",
+      "fecha": "2026-12-05T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 1,
       "precio": 0,
@@ -54,11 +70,11 @@
       }
     },
     {
-      "id": "9b1fa3f8-8eca-49f6-a026-40ef42abc3f1",
+      "id": "b46e6ae3-64e6-4602-8247-197069d5a813",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-04T14:00:00.000Z",
+      "fecha": "2026-12-05T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 3,
       "precio": 8000,
@@ -78,11 +94,11 @@
       }
     },
     {
-      "id": "5c0fa323-aaa4-4e2b-b1aa-9885820d964d",
+      "id": "35b96bf8-5f0b-46db-9717-da01698078d3",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Miramar",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-04T15:30:00.000Z",
+      "fecha": "2026-12-05T15:30:00.000Z",
       "hora": "15:30",
       "lugares": 1,
       "precio": 0,
@@ -112,37 +128,21 @@
       }
     },
     {
-      "id": "e321d446-bda1-4724-9120-c9cfce0ae36a",
-      "driverId": "29ce139f-2b06-4956-a920-7af82e230576",
-      "nombreOrigen": "Tandil",
-      "nombreDestino": "Rosario",
-      "fecha": "2026-12-04T18:00:00.000Z",
-      "hora": "18:00",
+      "id": "cbd30a1e-e030-463d-8788-f5390a04e08c",
+      "driverId": "6d456b3f-9ce2-4709-8212-dcf37a7ad918",
+      "nombreOrigen": "Buenos Aires",
+      "nombreDestino": "Mar del Plata",
+      "fecha": "2026-12-05T15:38:00.000Z",
+      "hora": "15:38",
       "lugares": 3,
-      "precio": 38000,
-      "informacion": "",
-      "aceptaPaquetes": true,
-      "paquetesConfig": {
-        "chico": {
-          "activo": true,
-          "precio": 0,
-          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
-        },
-        "mediano": {
-          "activo": true,
-          "precio": 0,
-          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
-        },
-        "grande": {
-          "activo": true,
-          "precio": 0,
-          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
-        }
-      },
+      "precio": 26000,
+      "informacion": "salgo desde caba (recoleta o alreddedores)  5/12 8  am",
+      "aceptaPaquetes": false,
+      "paquetesConfig": null,
       "userData": {
-        "username": "Catalina Rojas",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2F29ce139f-2b06-4956-a920-7af82e230576.jpg?alt=media&token=040abeac-bb79-4f3d-86ae-4d01b3700ca1",
-        "verified": true
+        "username": "xavier pla cardenas",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2F6d456b3f-9ce2-4709-8212-dcf37a7ad918.jpg?alt=media&token=3abf8312-1ede-41dd-9c78-c972da019172",
+        "verified": false
       }
     }
   ]
