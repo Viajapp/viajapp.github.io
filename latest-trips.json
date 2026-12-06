@@ -1,40 +1,6 @@
 {
-  "generatedAt": "2026-12-06T12:47:23.075Z",
+  "generatedAt": "2026-12-06T22:32:47.847Z",
   "trips": [
-    {
-      "id": "6687ecba-ed6c-4818-b599-f5e3d2db82d7",
-      "driverId": "cf3f5c01-e62f-45a2-8213-57c867f6824a",
-      "nombreOrigen": "Córdoba",
-      "nombreDestino": "Buenos Aires",
-      "fecha": "2026-12-06T17:03:00.000Z",
-      "hora": "17:03",
-      "lugares": 1,
-      "precio": 80000,
-      "informacion": "",
-      "aceptaPaquetes": true,
-      "paquetesConfig": {
-        "chico": {
-          "activo": true,
-          "precio": 20000,
-          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
-        },
-        "mediano": {
-          "activo": true,
-          "precio": 32000,
-          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
-        },
-        "grande": {
-          "activo": true,
-          "precio": 62000,
-          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
-        }
-      },
-      "userData": {
-        "username": "Agustín Sifuentes",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fcf3f5c01-e62f-45a2-8213-57c867f6824a.jpg?alt=media&token=1c884e34-5581-4a97-b1a2-5ae44422eff6",
-        "verified": false
-      }
-    },
     {
       "id": "4328b29c-0373-4579-80d3-1fee51b1dce5",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
@@ -83,6 +49,30 @@
       }
     },
     {
+      "id": "de7cca33-15ab-4058-b106-d489dede000e",
+      "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
+      "nombreOrigen": "Mar del Plata",
+      "nombreDestino": "Miramar",
+      "fecha": "2026-12-07T14:00:00.000Z",
+      "hora": "14:00",
+      "lugares": 3,
+      "precio": 8000,
+      "informacion": "viaje en Fiat uno rojo 3 puertas modelo 2005 con Vtv vigente y papeles en regla.",
+      "aceptaPaquetes": true,
+      "paquetesConfig": {
+        "chico": {
+          "activo": true,
+          "precio": 5000,
+          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
+        }
+      },
+      "userData": {
+        "username": "Martin Pulcini",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fbf70d5bc-98f6-4985-aeda-d7773e1c7417.jpg?alt=media&token=7921c3b1-42ce-4535-8294-26d054050f2a",
+        "verified": true
+      }
+    },
+    {
       "id": "2addedac-e272-4e0b-9cb5-aae7f696fe36",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
@@ -117,21 +107,31 @@
       }
     },
     {
-      "id": "de7cca33-15ab-4058-b106-d489dede000e",
+      "id": "63657ae9-10fa-4836-8177-5545af26437d",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
-      "nombreOrigen": "Mar del Plata",
-      "nombreDestino": "Miramar",
-      "fecha": "2026-12-07T14:00:00.000Z",
-      "hora": "14:00",
-      "lugares": 3,
-      "precio": 8000,
-      "informacion": "viaje en Fiat uno rojo 3 puertas modelo 2005 con Vtv vigente y papeles en regla.",
+      "nombreOrigen": "Miramar",
+      "nombreDestino": "Mar del Plata",
+      "fecha": "2026-12-07T15:30:00.000Z",
+      "hora": "15:30",
+      "lugares": 1,
+      "precio": 0,
+      "informacion": "transporte en Fiat uno rojo 3 puertas año 2005. por bultos mayores a 10kg consulte especificando tamaño.",
       "aceptaPaquetes": true,
       "paquetesConfig": {
         "chico": {
           "activo": true,
-          "precio": 5000,
+          "precio": 6500,
           "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
+        },
+        "mediano": {
+          "activo": true,
+          "precio": 17000,
+          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
+        },
+        "grande": {
+          "activo": true,
+          "precio": 40000,
+          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
         }
       },
       "userData": {
