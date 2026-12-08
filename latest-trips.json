@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T09:15:35.961Z",
+  "generatedAt": "2026-12-08T22:53:25.494Z",
   "trips": [
     {
-      "id": "bb29cff8-214d-4804-9f36-fcd2f0be875e",
+      "id": "a80d4db9-1282-47e0-bbde-78b9fc657917",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
       "nombreOrigen": "Necochea",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-08T11:00:00.000Z",
+      "fecha": "2026-12-09T11:00:00.000Z",
       "hora": "11:00",
       "lugares": 4,
       "precio": 30000,
@@ -20,29 +20,11 @@
       }
     },
     {
-      "id": "a678899e-df9c-4928-8904-eb91fa39aaca",
-      "driverId": "b7393d73-67ff-4b52-9202-8c1f920c2e27",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Balcarce",
-      "fecha": "2026-12-08T12:15:00.000Z",
-      "hora": "12:15",
-      "lugares": 3,
-      "precio": 6000,
-      "informacion": "",
-      "aceptaPaquetes": false,
-      "paquetesConfig": null,
-      "userData": {
-        "username": "Alberto Horacio Perretti",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb7393d73-67ff-4b52-9202-8c1f920c2e27.jpg?alt=media&token=8f8552f6-b343-4983-9276-62791acf4daf",
-        "verified": false
-      }
-    },
-    {
-      "id": "721f401d-40ab-40b4-a783-b732264d1945",
+      "id": "7befda32-e6bd-4596-829d-6c69750a64be",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-08T14:00:00.000Z",
+      "fecha": "2026-12-09T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 1,
       "precio": 0,
@@ -72,11 +54,11 @@
       }
     },
     {
-      "id": "f193a14e-42fd-4149-8cf0-9cb108bd557b",
+      "id": "9ba3efc3-c06f-4ca7-b4dc-98389e34b8e3",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-08T14:00:00.000Z",
+      "fecha": "2026-12-09T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 3,
       "precio": 8000,
@@ -96,11 +78,11 @@
       }
     },
     {
-      "id": "d0f8ba75-0a99-4df3-b638-bc6d51113f2f",
+      "id": "662fef46-8c4a-4b06-b10b-a29beded1fd9",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Miramar",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-08T15:30:00.000Z",
+      "fecha": "2026-12-09T15:30:00.000Z",
       "hora": "15:30",
       "lugares": 1,
       "precio": 0,
@@ -126,6 +108,24 @@
       "userData": {
         "username": "Martin Pulcini",
         "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fbf70d5bc-98f6-4985-aeda-d7773e1c7417.jpg?alt=media&token=7921c3b1-42ce-4535-8294-26d054050f2a",
+        "verified": true
+      }
+    },
+    {
+      "id": "01cfea55-4b7c-469f-b731-1f575b0b73ba",
+      "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
+      "nombreOrigen": "Necochea",
+      "nombreDestino": "Mar del Plata",
+      "fecha": "2026-12-10T11:00:00.000Z",
+      "hora": "11:00",
+      "lugares": 4,
+      "precio": 30000,
+      "informacion": "Cuento con auto habilitado para transporte de pasajeros (taxi)",
+      "aceptaPaquetes": false,
+      "paquetesConfig": null,
+      "userData": {
+        "username": "Agustín Guardia",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb2e9447e-e41a-49be-ad49-17ca42c60944.jpg?alt=media&token=bd6cedb8-33fa-417d-8428-20a53d5c8be8",
         "verified": true
       }
     }
