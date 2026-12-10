@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T08:53:32.714Z",
+  "generatedAt": "2026-12-10T02:02:06.453Z",
   "trips": [
     {
-      "id": "a80d4db9-1282-47e0-bbde-78b9fc657917",
+      "id": "01cfea55-4b7c-469f-b731-1f575b0b73ba",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
       "nombreOrigen": "Necochea",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-09T11:00:00.000Z",
+      "fecha": "2026-12-10T11:00:00.000Z",
       "hora": "11:00",
       "lugares": 4,
       "precio": 30000,
@@ -20,11 +20,11 @@
       }
     },
     {
-      "id": "7befda32-e6bd-4596-829d-6c69750a64be",
+      "id": "bc1e1779-140d-4e85-bc95-e5c510e430ae",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-09T14:00:00.000Z",
+      "fecha": "2026-12-10T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 1,
       "precio": 0,
@@ -54,11 +54,11 @@
       }
     },
     {
-      "id": "9ba3efc3-c06f-4ca7-b4dc-98389e34b8e3",
+      "id": "c330f08a-c4a6-480b-a4a3-00a49fdb1125",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Mar del Plata",
       "nombreDestino": "Miramar",
-      "fecha": "2026-12-09T14:00:00.000Z",
+      "fecha": "2026-12-10T14:00:00.000Z",
       "hora": "14:00",
       "lugares": 3,
       "precio": 8000,
@@ -78,11 +78,11 @@
       }
     },
     {
-      "id": "662fef46-8c4a-4b06-b10b-a29beded1fd9",
+      "id": "8670053e-eb0a-4c5b-8b8e-c7e93111a68b",
       "driverId": "bf70d5bc-98f6-4985-aeda-d7773e1c7417",
       "nombreOrigen": "Miramar",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-09T15:30:00.000Z",
+      "fecha": "2026-12-10T15:30:00.000Z",
       "hora": "15:30",
       "lugares": 1,
       "precio": 0,
@@ -112,11 +112,11 @@
       }
     },
     {
-      "id": "01cfea55-4b7c-469f-b731-1f575b0b73ba",
+      "id": "893985d5-e0dd-469d-b1f9-2ea2420a4a7a",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
       "nombreOrigen": "Necochea",
       "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-10T11:00:00.000Z",
+      "fecha": "2026-12-11T11:00:00.000Z",
       "hora": "11:00",
       "lugares": 4,
       "precio": 30000,
