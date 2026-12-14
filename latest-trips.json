@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:03:01.785Z",
+  "generatedAt": "2026-12-14T03:00:13.570Z",
   "trips": [
     {
       "id": "bb46ba7b-bb4d-483c-882a-dc58f7ab46a3",
@@ -62,7 +62,7 @@
       "nombreDestino": "Mar del Plata",
       "fecha": "2026-12-14T12:00:00.000Z",
       "hora": "12:00",
-      "lugares": 1,
+      "lugares": 3,
       "precio": 15000,
       "informacion": "solo los lunes\n\n\n",
       "aceptaPaquetes": true,
