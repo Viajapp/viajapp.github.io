@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-14T20:16:04.423Z",
+  "generatedAt": "2026-12-15T17:51:16.438Z",
   "trips": [
-    {
-      "id": "d024e9a3-5b20-44e4-994c-14a83d9bed20",
-      "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-15T11:00:00.000Z",
-      "hora": "11:00",
-      "lugares": 4,
-      "precio": 30000,
-      "informacion": "Cuento con auto habilitado para transporte de pasajeros (taxi)",
-      "aceptaPaquetes": false,
-      "paquetesConfig": null,
-      "userData": {
-        "username": "Agustín Guardia",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb2e9447e-e41a-49be-ad49-17ca42c60944.jpg?alt=media&token=bd6cedb8-33fa-417d-8428-20a53d5c8be8",
-        "verified": true
-      }
-    },
-    {
-      "id": "78aaa503-5e52-4db8-99ac-e999bbd75211",
-      "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-15T11:00:00.000Z",
-      "hora": "11:00",
-      "lugares": 4,
-      "precio": 30000,
-      "informacion": "Cuento con auto habilitado para transporte de pasajeros (taxi)",
-      "aceptaPaquetes": false,
-      "paquetesConfig": null,
-      "userData": {
-        "username": "Agustín Guardia",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb2e9447e-e41a-49be-ad49-17ca42c60944.jpg?alt=media&token=bd6cedb8-33fa-417d-8428-20a53d5c8be8",
-        "verified": true
-      }
-    },
     {
       "id": "99e2dc67-82bc-4b02-8b71-b7a276010a31",
       "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
@@ -89,6 +53,24 @@
         "username": "Agustín Guardia",
         "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb2e9447e-e41a-49be-ad49-17ca42c60944.jpg?alt=media&token=bd6cedb8-33fa-417d-8428-20a53d5c8be8",
         "verified": true
+      }
+    },
+    {
+      "id": "4235e4a4-7a7d-4307-8988-bc33e7dadb60",
+      "driverId": "b7393d73-67ff-4b52-9202-8c1f920c2e27",
+      "nombreOrigen": "Necochea",
+      "nombreDestino": "Balcarce",
+      "fecha": "2026-12-18T19:14:00.000Z",
+      "hora": "19:14",
+      "lugares": 1,
+      "precio": 15000,
+      "informacion": "",
+      "aceptaPaquetes": false,
+      "paquetesConfig": null,
+      "userData": {
+        "username": "Alberto Horacio Perretti",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb7393d73-67ff-4b52-9202-8c1f920c2e27.jpg?alt=media&token=8f8552f6-b343-4983-9276-62791acf4daf",
+        "verified": false
       }
     }
   ]
