@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-17T04:07:30.599Z",
+  "generatedAt": "2026-12-17T14:47:02.466Z",
   "trips": [
-    {
-      "id": "40fc449e-1616-48e3-b86b-06ac23db6d70",
-      "driverId": "b2e9447e-e41a-49be-ad49-17ca42c60944",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-17T11:00:00.000Z",
-      "hora": "11:00",
-      "lugares": 4,
-      "precio": 30000,
-      "informacion": "Cuento con auto habilitado para transporte de pasajeros (taxi)",
-      "aceptaPaquetes": false,
-      "paquetesConfig": null,
-      "userData": {
-        "username": "Agustín Guardia",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2Fb2e9447e-e41a-49be-ad49-17ca42c60944.jpg?alt=media&token=bd6cedb8-33fa-417d-8428-20a53d5c8be8",
-        "verified": true
-      }
-    },
     {
       "id": "4235e4a4-7a7d-4307-8988-bc33e7dadb60",
       "driverId": "b7393d73-67ff-4b52-9202-8c1f920c2e27",
