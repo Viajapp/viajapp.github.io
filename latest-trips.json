@@ -1,24 +1,6 @@
 {
-  "generatedAt": "2026-12-25T04:03:03.369Z",
+  "generatedAt": "2026-12-25T15:22:55.093Z",
   "trips": [
-    {
-      "id": "73a82eaf-da18-40b4-aca0-402cd4e19123",
-      "driverId": "90ea655c-e535-4591-bfd7-c110531ab6e8",
-      "nombreOrigen": "Necochea",
-      "nombreDestino": "Mar del Plata",
-      "fecha": "2026-12-25T13:01:00.000Z",
-      "hora": "13:01",
-      "lugares": 3,
-      "precio": 8292,
-      "informacion": "",
-      "aceptaPaquetes": false,
-      "paquetesConfig": null,
-      "userData": {
-        "username": "gonzalo pinzone",
-        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2F90ea655c-e535-4591-bfd7-c110531ab6e8.jpg?alt=media&token=5d6b3b9e-dfc8-42a2-b664-7396e4f63fa4",
-        "verified": false
-      }
-    },
     {
       "id": "76a793b4-d7b9-4a19-bf3e-f4cd293ff5cb",
       "driverId": "90ea655c-e535-4591-bfd7-c110531ab6e8",
