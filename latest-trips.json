@@ -1,4 +1,39 @@
 {
-  "generatedAt": "2026-12-27T17:40:15.220Z",
-  "trips": []
+  "generatedAt": "2026-12-27T23:24:34.032Z",
+  "trips": [
+    {
+      "id": "9419cf35-ce15-4f79-ba98-a37feb019892",
+      "driverId": "896db593-9dd4-490b-a038-bc9fd1265bc1",
+      "nombreOrigen": "Buenos Aires",
+      "nombreDestino": "Rosario",
+      "fecha": "2026-12-28T01:30:00.000Z",
+      "hora": "01:30",
+      "lugares": 3,
+      "precio": 19104,
+      "informacion": "Destino final, Centro Rosario.",
+      "aceptaPaquetes": true,
+      "paquetesConfig": {
+        "chico": {
+          "activo": true,
+          "precio": 10000,
+          "descripcion": "Hasta 30x30x30 cm, máximo 5 kg"
+        },
+        "mediano": {
+          "activo": true,
+          "precio": 10000,
+          "descripcion": "Hasta 50x50x50 cm, máximo 15 kg"
+        },
+        "grande": {
+          "activo": true,
+          "precio": 10000,
+          "descripcion": "Hasta 80x80x80 cm, máximo 30 kg"
+        }
+      },
+      "userData": {
+        "username": "Gaston Ariel Morello",
+        "profileImageUrl": "https://firebasestorage.googleapis.com/v0/b/viajapp-fir.appspot.com/o/profile_images%2F896db593-9dd4-490b-a038-bc9fd1265bc1.jpg?alt=media&token=f5128546-ce1e-45b6-b33d-d5d0dce5bca6",
+        "verified": true
+      }
+    }
+  ]
 }
